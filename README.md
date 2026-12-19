@@ -52,3 +52,16 @@ SIH prototype for AI-powered voice cloning impersonation detection, combining:
 5. Live prototype demo / screenshots.
 6. Impact — India-specific fraud context, elderly/vulnerable users, cybercrime
    reporting integration.
+   ## Demo Output
+
+### Layer 1: Watermark verified
+![Verified](verified.png.png)
+
+### Layer 2: Voice clone detection
+![Detection](detection.png.png)
+
+### Explainable features
+![Features](features.png.png)
+
+### Sample forensic report
+See [forensic_report.txt](forensic_report.txt)
