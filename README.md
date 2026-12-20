@@ -65,3 +65,8 @@ SIH prototype for AI-powered voice cloning impersonation detection, combining:
 
 ### Sample forensic report
 See [forensic_report.txt](forensic_report.txt)
+
+## Team 
+ - Susithra
+ - Subhiksha
+ - Varshni
